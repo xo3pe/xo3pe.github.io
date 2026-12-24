@@ -42,7 +42,7 @@ body {
 
 header {
   text-align: center;
-  padding: 15px 10px 5px;
+  padding: 35px 10px;
 }
 
 .avatar {
@@ -55,9 +55,11 @@ header {
 }
 
 h1 {
+
   color: #facc15;
   font-size: 42px;
-  margin: 0 0 5px;
+  margin: 15px 0 5px;
+
 }
 
 .subtitle {
@@ -143,35 +145,6 @@ ul {
   h1 { font-size: 36px; }
 }
 
-.visitor-counter {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  gap: 9px;
-  margin: 0 auto -5px;
-  padding: 0;
-  color: #000;
-  font-size: 14px;
-  transform: translateX(-12px);
-}
-.counterapi {
-  min-height: 30px;
-}
-
-
-.visitor-counter {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  gap: 9px;
-  margin: 4px auto 0;
-  transform: translateX(-12px);
-  color: #000;
-  font-size: 14px;
-}
-
 </style>
 </head>
 
@@ -181,23 +154,7 @@ ul {
 <header>
   <img class="avatar" src="profile.jpg" alt="Clasher">
 
-<div class="visitor-counter">
-  <svg width="30" height="30" viewBox="0 0 24 24"
-       fill="none" stroke="#000000" stroke-width="2.8"
-       stroke-linecap="round" stroke-linejoin="round">
-    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/>
-    <circle cx="12" cy="12" r="3"/>
-  </svg>
-  <span class="counterapi"
-        key="clasher-visitors"
-        unique="true"
-        noIcon="true"
-        color="#000000"
-        bg="transparent"
-        noLink="true"
-        style="min-height:0"></span>
-</div>
-<script src="https://counterapi.com/c.js?ns=xo3pe.github.io" async></script>
+
 
   <h1>Clasher</h1>
   <div class="subtitle">@xo3pe · Developer</div>
